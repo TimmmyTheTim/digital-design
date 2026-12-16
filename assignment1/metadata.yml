@@ -1,0 +1,12 @@
+---
+:id: 418788621
+:submitters:
+- :name: Max Li
+  :email: mal162@ucsd.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2026-07-16 09:48:24.125103000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2026-07-16 02:48:24.125103000 Z
+:status: processed
+:score: 73.0
